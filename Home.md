@@ -1,3 +1,3 @@
 Welcome to the slimrss wiki!
 
-* [Lessons Learned](lessonsLearned)
+* [Lessons Learned](Lessons-learned)
